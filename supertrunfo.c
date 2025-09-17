@@ -105,13 +105,57 @@ int main() {
 
 
     //Comparação de Cartas
-    printf("\nPopulação: Carta 1 venceu (%d) \n", (populacao_carta1 > populacao_carta2));
-    printf("Àrea: Carta 1 venceu (%d) \n", (areaKm_carta1 > areaKm_carta2));
-    printf("PIB: Carta 1 venceu (%d) \n", (pib_carta1 > pib_carta2));
-    printf("Pontos turísticos: Carta 2 venceu (%d) \n", (turismo_carta1 < turismo_carta2));
-    printf("Densidade Populacional: Carta 1 venceu (%d) \n", (densidadePopulacional1 > densidadePopulacional2));
-    printf("Pib per Capita: Carta 1 venceu (%d) \n", (PibperCapita1 > PibperCapita2));
-    printf("Super Poder : Carta 2 venceu (%d) \n", (superpoder1 < superpoder2));
+
+    printf("\n--- Comparação de Cartas ---\n");
+
+    if (populacao_carta1> populacao_carta2)
+    {
+        printf("A carta 1 venceu com maior população!\n");
+    }else{
+        printf("A carta 2 venceu com maior população!\n");
+    }
+    
+    if (areaKm_carta1> areaKm_carta2)
+    {
+        printf("A carta 1 tem maior Àrea K²!\n");
+    }else{
+        printf("A carta 2 tem maior Àrea K²!\n");
+    }
+
+    if (pib_carta1> pib_carta2)
+    {
+        printf("A carta 1 tem o maior PIB!\n");
+    }else{
+        printf("A carta 2 tem o maior PIB!\n");
+    }
+
+    if (turismo_carta1>turismo_carta2)
+    {
+        printf("A carta 1 tem mais pontos turísticos!\n");
+    }else{
+        printf("A carta 2 tem mais pontos turísticos!\n");
+    }
+
+    if(densidadePopulacional1> densidadePopulacional2){
+        printf("A carta 1 tem maior desidade populacional!\n");
+    }else{
+        printf("A carta 2 tem maior desidade populacional!\n");
+    }
+
+    if (PibperCapita1> PibperCapita2)
+    {
+        printf("A carta 1 tem maior PIB per Capita!\n");
+    }else{
+        printf("A carta 2 tem maior PIB per Capita!\n");
+    }
+
+    if (superpoder1>superpoder2)
+    {
+        printf("Carta 1 tem maior Super Poder !\n");
+    }else{
+        printf("A carta 2 tem maior Super Poder !\n");
+    }
+    
     
     return 0;
 }
