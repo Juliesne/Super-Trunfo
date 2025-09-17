@@ -151,7 +151,7 @@ int main() {
 
     if (superpoder1>superpoder2)
     {
-        printf("Carta 1 tem maior Super Poder !\n");
+        printf("A Carta 1 tem maior Super Poder !\n");
     }else{
         printf("A carta 2 tem maior Super Poder !\n");
     }
